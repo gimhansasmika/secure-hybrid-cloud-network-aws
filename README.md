@@ -31,7 +31,7 @@ The private EC2 server can be accessed through SSH and HTTP only through the VPN
 
 The editable Draw.io source file is also included:
 
-`architecture/secure-hybrid-cloud-network-aws.drawio`
+
 
 ---
 
